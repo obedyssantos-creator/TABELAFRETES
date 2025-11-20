@@ -1,0 +1,106 @@
+Criar app mobile
+React Native
+Visual bonito e moderno
+Funcionalidade de temas (claro e escuro)
+Banco de dados sqlite para local storage
+Funcionamento Off-line
+
+Serão 5 telas:
+
+Login
+Calculadora de Fretes
+Tabelas de Fretes
+Tabela de Pedágios
+Configurações
+
+Tela de Login
+
+1°parte: Login
+- Senha Docemel@2026
+- botão visualização de senha
+- função recuperação de senha
+- Botão de "entrar" (para logar no app)
+- Logo arquivo "logologin.png" a imagem está em anexo
+
+Tela de Calculadora de Fretes:
+
+campos:
+
+1. Tipo de Veículo (da lista de veículos)
+2. Km Saída (campo de digitação de número)
+3. Valor do Km (se baseará lista de veículos, consultando o campo "Tipo de veículos" e associando aqui o valor atrelado ao veículo escolhido)
+4. Valor Frete Saída (cálculo automático entre o valor digitado no campo "Km Saída" multiplicado pelo valor do campo "Valor do Km Carregado")
+5. Retorno Vazio? (lista Sim ou Não)
+
+Primeira variação: usuário escolheu "Sim" no campo "Retorno Vazio", abrirá os seguintes campos:
+
+6. Km Retorno (campo de digitação de número)
+7. Valor do Km vazio (se baseará lista de veículos, consultando o campo "Tipo de veículos" e associando aqui o valor atrelado ao veículo escolhido)
+8. Valor Frete Retorno (cálculo automático entre o valor digitado no campo "Km Retorno" multiplicado pelo valor do campo "Valor do Km Vazio")
+
+Segunda variação: usuário escolheu "Não" no campo "Retorno Vazio", abrirá um campo chamado também Valor Frete Retorno que repetirá automaticamente o mesmo valor preenchido no campo "Valor Frete Saída".
+
+Próximos campos...
+
+Roteiro possui pedagios? (Sim ou Não)
+Se clicar em não , segue o modal apenas fechará , mas se clicar em sim, abrirá um modal com os seguintes campos para preencher:
+
+9. Quantidade do Pedágio1:
+10. Valor do Pedágio1: 
+
+Mensagem: deseja incluir maie Pedágios ? (Sim ou Não)
+Clicando em "Não" o modal fechará registrando as informações dos pedagios na tela para seguimento dos preenchimento nos demais campos , mas se clicar em "Sim", vai abrir mais outros campos:
+
+9.1 Quantidade do Pedágio2:
+10.1 Valor do Pedágio2:
+
+ E assim sucessivamente até que o usuário clique em "Não". 
+
+Após clicar em não , o modal já fechado , o valor total da soma dos Pedágios vão aparecer na tela principal de cálculo de fretes e logo abaixo teremos:
+
+Valor Total do Frete: sendo este a soma entre valor frete saída + valor frete retorno + valor total da soma dos Pedágios
+
+Logo abaixo terá mais um campo chamado: Valor da carga. Ao ser preenchido, abaixo desse campo teremos um cálculo da despesa de frete, que será assim:
+
+Valor total do frete dividido pelo valor da carga
+
+Retornando o valor em % com apenas 2 digitos após a virgula.
+
+Sempre que o valor for menor que 4,00%, o card ficará verde, se o valor for entre 4,00% a 6,00% o card ficará amarelo e se for maior que 6,00% vai ser vermelho.
+
+Tela tabela de fretes:
+
+Crie uma tabela completa com todas as colunas, extraindo com base de dados as informações do arquivo tabeladefretes.xlsx
+
+Observação1: criar um botão de incluir um novo frete, onde vai abrir um modal para incluir as informações de todos os campos e salvar.
+Observação2: criar em cada frete um botão de editar o frete , que edita qualquer campo do frete.
+Observação3: criar em cada frete um botão de exclusão de frete. Criar modal de confirmação exclusão (sim ou não).
+
+Tela tabela de Pedágios:
+
+Crie uma tabela completa com todas as colunas, extraindo com base de dados as informações do arquivo tabeladepedagioss.xlsx
+
+Observação1: criar um botão de incluir um novo pedagio, onde vai abrir um modal para incluir as informações de todos os campos e salvar.
+Observação2: criar em cada pedagio um botão de editar o pedagio , que edita qualquer campo do pedagio.
+Observação3: criar em cada pedagio um botão de exclusão de Pedágio. Criar modal de confirmação exclusão (sim ou não).
+
+Tela configurações:
+
+Nessa tela, ficará terá 6 botões:
+
+1. Botão de importar arquivo csv de novos fretes( vai incluir ou atualizar quando ja existentes novos fretes automaticamente na tabela de fretes na tela tabela de fretes)
+
+2. Botão de importar arquivo csv de novos Pedágios(vai incluir ou atualizar quando ja existentes novos Pedágios automaticamente na tabela de pedagios na tela tabela de pedagios)
+
+3. Botão exportar tabela de fretes em xlsx ( ja formatada como tabela, com o cabeçalho ja na cor verde e com filtros, com todos os campos)
+
+4. Botão exportar tabela de Pedágios em xlsx ( ja formatada como tabela, com o cabeçalho ja na cor verde e com filtros, com todos os campos)
+
+5. Botão gerar arquivo da tabela de fretes em pdf ( com bordas, grades, cards com totais numeros de fretes cadastrados, valor médio total,  tabelas de frete valor médio por Rota e quantidade, tudo organizado. Colocar logo no relatório pdf. 
+
+6. Botão gerar arquivo da tabela de Pedágios em pdf ( com bordas, grades, cards com totais numeros de Pedágios cadastrados, valor médio total,  tabelas de pedagios valor médio por Rota e quantidade, tudo organizado. Colocar logo no relatório pdf. 
+
+7. Botão de compartilhar tabela de fretes via WhatsApp como mensagem
+Campos: Rota, Tipo veículo, Valor Total frete, Valor Mín. Carga, % Despesa
+
+8. Botão de compartilhar tabela de Pedágios via WhatsApp como mensagem
